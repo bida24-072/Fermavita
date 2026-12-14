@@ -21,39 +21,90 @@
   </header>
 
   <main>
-    <section class="page-header">
+    <!-- PAGE HEADER WITH IMAGE -->
+    <section class="page-header page-header-img">
       <div class="container">
-        <h1>Testing Data & Progress</h1>
-        <p class="lead">Current trial results and project timeline.</p>
+        <span class="badge">Field trials · Prototype data</span>
+        <h1>Testing Data &amp; Progress</h1>
+        <p class="lead">Current trial results, production metrics, and project timeline.</p>
       </div>
     </section>
 
+    <!-- TESTING CARDS WITH IMAGES -->
     <section class="section">
       <div class="container">
+        <h2>Key Results</h2>
+        <p class="section-lead">Real progress from our prototype testing phase in Botswana.</p>
+
         <div class="grid grid-2">
           <div class="card">
-            <h3>Field Trials</h3>
+            <img class="card-img" src="https://images.unsplash.com/photo-1592841200221-a6898f307baa?auto=format&fit=crop&w=800&q=80" alt="Tomato plants field trial" />
+            <h3>🍅 Field Trials</h3>
             <p>Trials on tomato plants showed Fermavita remains effective under harsh weather conditions, maintaining plant health and yield.</p>
           </div>
+
           <div class="card">
-            <h3>Production Data</h3>
+            <img class="card-img" src="https://images.unsplash.com/photo-1586771107445-d3ca888129ff?auto=format&fit=crop&w=800&q=80" alt="Organic waste processing into liquid fertilizer" />
+            <h3>♻️ Production Data</h3>
             <p>In the past 8 months, the team has processed <strong>500 kg</strong> of organic waste into <strong>75 L</strong> of Fermavita prototype.</p>
           </div>
+
           <div class="card">
-            <h3>Project Timeline</h3>
+            <img class="card-img" src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=80" alt="University of Botswana research" />
+            <h3>🎓 Project Timeline</h3>
             <p>Research project running <strong>June 2025 – December 2027</strong> (University of Botswana research portal). Currently in progress.</p>
           </div>
+
           <div class="card">
-            <h3>Showcases</h3>
-            <p>Showcased at LCOY Botswana 2025 and MIT Demo Day, receiving feedback from agricultural and innovation experts.</p>
+            <img class="card-img" src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80" alt="Innovation showcase event" />
+            <h3>🏆 Showcases</h3>
+            <p>Showcased at <strong>LCOY Botswana 2025</strong> and <strong>MIT Demo Day</strong>, receiving feedback from agricultural and innovation experts.</p>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISUAL PROOF / DILUTION BANNER -->
+    <section class="section section-dark">
+      <div class="container">
+        <div class="proof-split">
+          <div>
+            <span class="badge badge-light">Dilution Efficiency</span>
+            <h2>250 ml feeds 75 litres of water</h2>
+            <p class="section-lead" style="color: rgba(255,255,255,0.85);">
+              One small bottle goes a long way. Fermavita is concentrated so a single dose can treat a smallholder field — cutting fertilizer costs dramatically compared to imported brands.
+            </p>
+            <div class="hero-actions">
+              <a href="farmers.html" class="btn" style="background:#fff; color:var(--green-dark);">See how farmers use it</a>
+              <a href="contact.html" class="btn btn-ghost" style="color:#fff; border-color:#fff;">Request a trial</a>
+            </div>
+          </div>
+          <div>
+            <img class="proof-img" src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=800&q=80" alt="Watering crops with diluted liquid fertilizer" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY STRIP -->
+    <section class="section section-alt">
+      <div class="container">
+        <h2>Prototype Gallery</h2>
+        <p class="section-lead">Snapshots from the fermentation process, trials, and showcases.</p>
+        <div class="gallery-grid">
+          <img src="https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?auto=format&fit=crop&w=600&q=80" alt="Organic compost" />
+          <img src="https://images.unsplash.com/photo-1621460248083-6271cc4437a8?auto=format&fit=crop&w=600&q=80" alt="Fermentation liquid" />
+          <img src="https://images.unsplash.com/photo-1592841200221-a6898f307baa?auto=format&fit=crop&w=600&q=80" alt="Tomato plants" />
+          <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=600&q=80" alt="Smallholder farmer" />
         </div>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="container"><p>© <span id="year"></span> Fermavita · BioCrude Innovations · Botswana</p></div>
+    <div class="container">
+      <p>© <span id="year"></span> Fermavita · BioCrude Innovations · Botswana</p>
+    </div>
   </footer>
   <script src="script.js"></script>
 </body>
