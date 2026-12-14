@@ -1,0 +1,95 @@
+:root {
+  --green: #1f7a3f;
+  --green-dark: #145a2c;
+  --green-light: #e8f5ec;
+  --ink: #1a1f1c;
+  --muted: #5b665f;
+  --bg: #ffffff;
+  --bg-alt: #f6faf7;
+  --radius: 12px;
+  --max: 1080px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--ink);
+  line-height: 1.6;
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main { flex: 1; }
+.container { max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+.narrow { max-width: 640px; }
+
+/* NAV */
+.nav { position: sticky; top: 0; background: rgba(255,255,255,.92); backdrop-filter: blur(8px); border-bottom: 1px solid #e6ece8; z-index: 10; }
+.nav-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.logo { font-weight: 800; font-size: 1.25rem; color: var(--green); text-decoration: none; letter-spacing: -.02em; }
+.nav nav { display: flex; gap: 20px; align-items: center; }
+.nav nav a { color: var(--muted); text-decoration: none; font-size: .95rem; font-weight: 500; }
+.nav nav a:hover, .nav nav a.active { color: var(--green); }
+
+/* BUTTONS */
+.btn { display: inline-block; background: var(--green); color: #fff; padding: 12px 22px; border-radius: 8px; text-decoration: none; font-weight: 600; border: none; cursor: pointer; transition: background .2s; }
+.btn:hover { background: var(--green-dark); }
+.btn-ghost { background: transparent; color: var(--green); border: 2px solid var(--green); }
+.btn-ghost:hover { background: var(--green-light); }
+.btn-sm { padding: 8px 16px; font-size: .9rem; }
+
+/* HERO / HEADERS */
+.hero { padding: 80px 0 60px; background: linear-gradient(180deg, var(--bg-alt), #fff); }
+.page-header { padding: 60px 0 40px; background: var(--bg-alt); border-bottom: 1px solid #e6ece8; }
+.badge { display: inline-block; background: var(--green-light); color: var(--green-dark); font-size: .8rem; font-weight: 600; padding: 4px 12px; border-radius: 999px; margin-bottom: 20px; }
+.hero h1, .page-header h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; letter-spacing: -.02em; max-width: 800px; }
+.page-header h1 { font-size: clamp(1.8rem, 4vw, 2.5rem); }
+.lead { font-size: 1.15rem; color: var(--muted); max-width: 640px; margin: 20px 0 28px; }
+.hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+.stats { display: flex; gap: 40px; margin-top: 48px; flex-wrap: wrap; }
+.stats div { display: flex; flex-direction: column; }
+.stat-num { font-size: 1.6rem; font-weight: 800; color: var(--green); }
+.stat-label { font-size: .85rem; color: var(--muted); }
+
+/* SECTIONS */
+.section { padding: 60px 0; }
+.section-alt { background: var(--bg-alt); }
+.section h2 { font-size: clamp(1.5rem, 3vw, 2rem); letter-spacing: -.02em; margin-bottom: 12px; }
+.section-lead { color: var(--muted); max-width: 640px; margin-bottom: 32px; font-size: 1.1rem; }
+
+/* GRID & CARDS */
+.grid { display: grid; gap: 20px; }
+.grid-3 { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+.grid-2 { grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+.card { background: #fff; border: 1px solid #e6ece8; border-radius: var(--radius); padding: 24px; }
+.card h3 { color: var(--green-dark); margin-bottom: 8px; font-size: 1.1rem; }
+.card p { color: var(--muted); font-size: .95rem; }
+
+.list { padding-left: 20px; color: var(--muted); }
+.list li { margin-bottom: 8px; }
+
+/* FAQ */
+details { background: #fff; border: 1px solid #e6ece8; border-radius: 8px; padding: 14px 18px; margin-bottom: 10px; }
+summary { cursor: pointer; font-weight: 600; color: var(--green-dark); }
+details p { margin-top: 8px; color: var(--muted); font-size: .95rem; }
+
+/* FORM */
+.contact-form { display: grid; gap: 16px; }
+.contact-form label { display: grid; gap: 6px; font-weight: 600; font-size: .9rem; }
+.contact-form input, .contact-form textarea { font: inherit; padding: 12px; border: 1px solid #cdd8d1; border-radius: 8px; }
+.contact-form input:focus, .contact-form textarea:focus { outline: 2px solid var(--green); border-color: transparent; }
+.small { font-size: .9rem; color: var(--muted); margin-top: 16px; }
+.small a { color: var(--green); }
+
+/* FOOTER */
+.footer { border-top: 1px solid #e6ece8; padding: 28px 0; text-align: center; color: var(--muted); font-size: .9rem; }
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .nav nav { display: none; } /* Hides links on small screens for simplicity */
+  .hero { padding: 56px 0 40px; }
+  .stats { gap: 24px; }
+}
