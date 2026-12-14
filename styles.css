@@ -87,11 +87,41 @@ details p { margin-top: 8px; color: var(--muted); font-size: .95rem; }
 /* FOOTER */
 .footer { border-top: 1px solid #e6ece8; padding: 28px 0; text-align: center; color: var(--muted); font-size: .9rem; }
 
-/* MOBILE */
+/* Mobile nav toggle button (hidden on desktop) */
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.6rem;
+  color: var(--green);
+  cursor: pointer;
+  padding: 4px 8px;
+}
+
 @media (max-width: 768px) {
-  .nav nav { display: none; } /* Hides links on small screens for simplicity */
+  .nav-toggle { display: block; }
+
+  .nav nav {
+    display: none;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    background: #fff;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 16px 20px;
+    gap: 14px;
+    border-bottom: 1px solid #e6ece8;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    z-index: 20;
+  }
+
+  .nav nav.open { display: flex; }
+
   .hero { padding: 56px 0 40px; }
   .stats { gap: 24px; }
+}
 }
 /* Split Hero for Homepage */
 .hero-split {
