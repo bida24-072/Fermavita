@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Contact — Fermavita</title>
+  <meta name="description" content="Contact BioCrude Innovations about Fermavita trials, partnerships, or feedback via form or WhatsApp." />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -21,29 +22,110 @@
   </header>
 
   <main>
-    <section class="page-header">
+    <!-- PAGE HEADER WITH IMAGE -->
+    <section class="page-header page-header-img">
       <div class="container">
+        <span class="badge">Trials · Partnerships · Feedback</span>
         <h1>Contact / Follow</h1>
-        <p class="lead">Interested in a trial, partnership, or have feedback? Send us a message.</p>
+        <p class="lead">Interested in a trial, partnership, or have feedback? Reach out to the Fermavita team.</p>
       </div>
     </section>
 
+    <!-- CONTACT FORM + WHATSAPP / IMAGE SPLIT -->
     <section class="section">
-      <div class="container narrow">
-        <!-- Replace with your Formspree endpoint -->
-        <form class="contact-form" action="https://formspree.io/f/your-id" method="POST">
-          <label>Name <input type="text" name="name" required /></label>
-          <label>Email or Phone Number <input type="text" name="contact" required /></label>
-          <label>Message <textarea name="message" rows="4" required></textarea></label>
-          <button type="submit" class="btn">Send Message</button>
-        </form>
-        <p class="small">Prefer WhatsApp? <a href="https://wa.me/267XXXXXXXX">Message us directly</a>.</p>
+      <div class="container">
+        <div class="proof-split">
+          <!-- LEFT: FORM -->
+          <div>
+            <h2>Send us a message</h2>
+            <p class="section-lead">Fill in the form and we'll get back to you during our prototype testing phase.</p>
+
+            <!-- Replace action with your Formspree endpoint -->
+            <form class="contact-form" action="https://formspree.io/f/your-id" method="POST">
+              <label>
+                Name
+                <input type="text" name="name" placeholder="Your name" required />
+              </label>
+              <label>
+                Email or Phone Number
+                <input type="text" name="contact" placeholder="e.g. +267 7X XXX XXX or email" required />
+              </label>
+              <label>
+                I am a...
+                <select name="role" style="font: inherit; padding: 12px; border: 1px solid #cdd8d1; border-radius: 8px;">
+                  <option value="farmer">Smallholder farmer (trial request)</option>
+                  <option value="partner">Researcher / Partner</option>
+                  <option value="investor">Investor / Supporter</option>
+                  <option value="other">Other / General feedback</option>
+                </select>
+              </label>
+              <label>
+                Message
+                <textarea name="message" rows="5" placeholder="Tell us about your farm, field size, or question..." required></textarea>
+              </label>
+              <button type="submit" class="btn">Send Message</button>
+            </form>
+          </div>
+
+          <!-- RIGHT: IMAGE + WHATSAPP CARD -->
+          <div>
+            <div class="card" style="margin-bottom: 20px;">
+              <img class="card-img" src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=800&q=80" alt="Farmer in field contacting Fermavita" />
+              <h3>Chat on WhatsApp</h3>
+              <p>Prefer to talk directly? Message us on WhatsApp for quick questions about trial samples or usage.</p>
+              <div style="margin-top: 16px;">
+                <a href="https://wa.me/267XXXXXXXX?text=Hello%20Fermavita%20team%2C%20I%27m%20interested%20in%20a%20trial%20or%20learning%20more."
+                   class="btn"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   style="background: #25D366; color: #fff; width: 100%; text-align: center;">
+                  💬 Message us on WhatsApp
+                </a>
+              </div>
+            </div>
+
+            <div class="card">
+              <h3>Based in Botswana</h3>
+              <p><strong>BioCrude Innovations</strong><br />Founder: Freddie Rakwadi<br />Prototype phase: 2025 – 2027</p>
+              <p style="margin-top: 10px; font-size: 0.9rem;">
+                * Replace the WhatsApp number with the official Fermavita / BioCrude Innovations number.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOR TRIAL FARMERS / PARTNERS STRIP -->
+    <section class="section section-alt">
+      <div class="container">
+        <h2>Who should reach out?</h2>
+        <p class="section-lead">We are actively looking for collaborators during the testing phase.</p>
+        <div class="grid grid-3">
+          <div class="card">
+            <img class="card-img" src="https://images.unsplash.com/photo-1592841200221-a6898f307baa?auto=format&fit=crop&w=600&q=80" alt="Smallholder trial farmer" />
+            <h3>Smallholder Farmers</h3>
+            <p>Apply for a trial sample and help test Fermavita on tomatoes, vegetables, or grains.</p>
+          </div>
+          <div class="card">
+            <img class="card-img" src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=600&q=80" alt="Research partners" />
+            <h3>Researchers &amp; Partners</h3>
+            <p>Collaborate on field trials, soil health analysis, or distribution across Botswana.</p>
+          </div>
+          <div class="card">
+            <img class="card-img" src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=600&q=80" alt="Innovation and investment community" />
+            <h3>Supporters &amp; Investors</h3>
+            <p>Help us scale up production and packaging ahead of commercial launch.</p>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="container"><p>© <span id="year"></span> Fermavita · BioCrude Innovations · Botswana</p></div>
+    <div class="container">
+      <p>© <span id="year"></span> Fermavita · BioCrude Innovations · Botswana</p>
+    </div>
   </footer>
   <script src="script.js"></script>
 </body>
