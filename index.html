@@ -22,24 +22,49 @@
   </header>
 
   <main>
-    <!-- HERO SECTION -->
+    <!-- HERO SECTION WITH SLIDESHOW -->
     <section class="hero">
-      <div class="container">
-        <p class="badge">Prototype testing phase · Botswana</p>
-        <h1>Organic liquid fertilizer that costs less and goes further.</h1>
-        <p class="lead">
-          Fermavita is a fermented organic liquid fertilizer and soil conditioner.
-          Just <strong>250 ml</strong> dilutes into <strong>75 litres</strong> of water —
-          giving smallholder farmers an affordable alternative to imported fertilizers.
-        </p>
-        <div class="hero-actions">
-          <a href="contact.html" class="btn">Request a trial</a>
-          <a href="principles.html" class="btn btn-ghost">How it works</a>
+      <div class="container hero-split">
+        <div>
+          <p class="badge">Prototype testing phase · Botswana</p>
+          <h1>Organic liquid fertilizer that costs less and goes further.</h1>
+          <p class="lead">
+            Fermavita is a fermented organic liquid fertilizer and soil conditioner.
+            Just <strong>250 ml</strong> dilutes into <strong>75 litres</strong> of water —
+            giving smallholder farmers an affordable alternative to imported fertilizers.
+          </p>
+          <div class="hero-actions">
+            <a href="contact.html" class="btn">Request a trial</a>
+            <a href="principles.html" class="btn btn-ghost">How it works</a>
+          </div>
+          <div class="stats">
+            <div><span class="stat-num">250 ml</span><span class="stat-label">dilutes to 75 L</span></div>
+            <div><span class="stat-num">75 L</span><span class="stat-label">prototype produced</span></div>
+            <div><span class="stat-num">500 kg</span><span class="stat-label">organic waste processed</span></div>
+          </div>
         </div>
-        <div class="stats">
-          <div><span class="stat-num">250 ml</span><span class="stat-label">dilutes to 75 L</span></div>
-          <div><span class="stat-num">75 L</span><span class="stat-label">prototype produced</span></div>
-          <div><span class="stat-num">500 kg</span><span class="stat-label">organic waste processed</span></div>
+
+        <!-- SLIDESHOW -->
+        <div class="slideshow">
+          <div class="slide active">
+            <img src="https://images.unsplash.com/photo-1592841200221-a6898f307baa?auto=format&fit=crop&w=900&q=80" alt="Healthy tomato plants" />
+            <span class="slide-caption">Tested on tomato crops in Botswana</span>
+          </div>
+          <div class="slide">
+            <img src="https://images.unsplash.com/photo-1586771107445-d3ca888129ff?auto=format&fit=crop&w=900&q=80" alt="Organic compost and soil" />
+            <span class="slide-caption">Made from fermented organic waste</span>
+          </div>
+          <div class="slide">
+            <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=900&q=80" alt="Farmer watering crops" />
+            <span class="slide-caption">250 ml feeds up to 75 L of water</span>
+          </div>
+
+          <!-- Slide dots -->
+          <div class="slide-dots">
+            <button class="dot active" onclick="goToSlide(0)" aria-label="Slide 1"></button>
+            <button class="dot" onclick="goToSlide(1)" aria-label="Slide 2"></button>
+            <button class="dot" onclick="goToSlide(2)" aria-label="Slide 3"></button>
+          </div>
         </div>
       </div>
     </section>
@@ -51,19 +76,22 @@
         <p class="section-lead">Learn more about how we turn local organic waste into affordable crop nutrition.</p>
         <div class="grid grid-3">
           <div class="card">
+            <img class="card-img" src="https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?auto=format&fit=crop&w=600&q=80" alt="Compost and fermentation" />
             <h3>Product Principles</h3>
             <p>Discover how organic compost and food waste are fermented into a nutrient-rich liquid, and which crops benefit most.</p>
-            <p style="margin-top: 14px;"><a href="principles.html" style="color: var(--green); font-weight: 600; text-decoration: none;">Learn how it works →</a></p>
+            <p style="margin-top: 14px;"><a href="principles.html" class="card-link">Learn how it works →</a></p>
           </div>
           <div class="card">
+            <img class="card-img" src="https://images.unsplash.com/photo-1592841200221-a6898f307baa?auto=format&fit=crop&w=600&q=80" alt="Tomato plant trials" />
             <h3>Testing Data</h3>
             <p>Read our tomato field trial results, harsh weather performance, and prototype production numbers.</p>
-            <p style="margin-top: 14px;"><a href="testing.html" style="color: var(--green); font-weight: 600; text-decoration: none;">View test results →</a></p>
+            <p style="margin-top: 14px;"><a href="testing.html" class="card-link">View test results →</a></p>
           </div>
           <div class="card">
+            <img class="card-img" src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=600&q=80" alt="Smallholder farmer in field" />
             <h3>For Farmers</h3>
             <p>See dilution instructions, cost-saving benefits, frequently asked questions, and how to apply for a trial sample.</p>
-            <p style="margin-top: 14px;"><a href="farmers.html" style="color: var(--green); font-weight: 600; text-decoration: none;">Farmer resources →</a></p>
+            <p style="margin-top: 14px;"><a href="farmers.html" class="card-link">Farmer resources →</a></p>
           </div>
         </div>
       </div>
@@ -76,14 +104,17 @@
         <p class="section-lead">Fermavita closes the loop on local waste while reducing reliance on expensive imported fertilizers.</p>
         <div class="grid grid-3">
           <div class="card">
+            <img class="card-img" src="https://images.unsplash.com/photo-1586771107445-d3ca888129ff?auto=format&fit=crop&w=600&q=80" alt="Collecting organic waste" />
             <h3>1. Collect</h3>
             <p>Organic compost and food waste are gathered locally, reducing landfill pressure in Botswana communities.</p>
           </div>
           <div class="card">
+            <img class="card-img" src="https://images.unsplash.com/photo-1621460248083-6271cc4437a8?auto=format&fit=crop&w=600&q=80" alt="Fermentation process" />
             <h3>2. Ferment</h3>
             <p>Controlled fermentation breaks down the organic matter into a concentrated, nutrient-rich liquid.</p>
           </div>
           <div class="card">
+            <img class="card-img" src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=600&q=80" alt="Watering crops with diluted fertilizer" />
             <h3>3. Dilute & Apply</h3>
             <p>Mix 250 ml of Fermavita into 75 L of water to fertilize and condition a smallholder field.</p>
           </div>
@@ -98,18 +129,22 @@
         <p class="section-lead">Currently in prototype testing as part of a research project running from June 2025 to December 2027.</p>
         <div class="grid grid-2">
           <div class="card">
+            <img class="card-img" src="https://images.unsplash.com/photo-1592841200221-a6898f307baa?auto=format&fit=crop&w=800&q=80" alt="Tomato plant trial" />
             <h3>🍅 Tomato Plant Trials</h3>
             <p>Field trials on tomato plants showed that Fermavita remains effective under harsh weather conditions, supporting plant growth when imported fertilizers are out of reach.</p>
           </div>
           <div class="card">
+            <img class="card-img" src="https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?auto=format&fit=crop&w=800&q=80" alt="Organic waste processing" />
             <h3>♻️ Waste Reduction Impact</h3>
             <p>Over the past 8 months, the team has processed <strong>500 kg</strong> of organic waste to produce <strong>75 L</strong> of Fermavita prototype.</p>
           </div>
           <div class="card">
+            <img class="card-img" src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=800&q=80" alt="Innovation showcase event" />
             <h3>🏆 Innovation Showcases</h3>
             <p>Presented at <strong>LCOY Botswana 2025</strong> and <strong>MIT Demo Day</strong>, gathering feedback from agricultural and climate innovation leaders.</p>
           </div>
           <div class="card">
+            <img class="card-img" src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=80" alt="University research" />
             <h3>🎓 University of Botswana Research</h3>
             <p>Backed by academic research tracking prototype performance, packaging, and scale-up readiness through 2027.</p>
           </div>
@@ -121,7 +156,7 @@
     </section>
 
     <!-- FOR FARMERS CTA -->
-    <section class="section section-alt">
+    <section class="section section-dark">
       <div class="container narrow" style="text-align: center;">
         <h2>Are you a smallholder farmer in Botswana?</h2>
         <p class="section-lead" style="margin-left: auto; margin-right: auto;">
@@ -130,7 +165,7 @@
         </p>
         <div class="hero-actions" style="justify-content: center;">
           <a href="contact.html" class="btn">Apply for a trial</a>
-          <a href="farmers.html" class="btn btn-ghost">Read farmer FAQ</a>
+          <a href="farmers.html" class="btn btn-ghost" style="color:#fff; border-color:#fff;">Read farmer FAQ</a>
         </div>
       </div>
     </section>
