@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Fermavita</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">Fermavita</a>
+      <nav>
+        <a href="principles.html">Product Principles</a>
+        <a href="testing.html">Testing Data</a>
+        <a href="farmers.html">For Farmers</a>
+        <a href="about.html">Project Background</a>
+        <a href="contact.html" class="btn btn-sm active">Get in touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>Contact / Follow</h1>
+        <p class="lead">Interested in a trial, partnership, or have feedback? Send us a message.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container narrow">
+        <!-- Replace with your Formspree endpoint -->
+        <form class="contact-form" action="https://formspree.io/f/your-id" method="POST">
+          <label>Name <input type="text" name="name" required /></label>
+          <label>Email or Phone Number <input type="text" name="contact" required /></label>
+          <label>Message <textarea name="message" rows="4" required></textarea></label>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+        <p class="small">Prefer WhatsApp? <a href="https://wa.me/267XXXXXXXX">Message us directly</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container"><p>© <span id="year"></span> Fermavita · BioCrude Innovations · Botswana</p></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
